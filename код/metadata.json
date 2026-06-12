@@ -1,0 +1,6 @@
+{
+  "name": "Пептиды и Препараты",
+  "description": "Современный одностраничный сайт по продаже сертифицированных пептидов и препаратов с удобной консультацией в WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
